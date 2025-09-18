@@ -1,0 +1,10 @@
+{
+  "name": "@repo/game-logic",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo 'No build step needed for this package'",
+    "dev": "echo 'Game logic package ready'",
+    "lint": "echo 'No linting configured'"
+  }
+}

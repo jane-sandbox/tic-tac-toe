@@ -1,0 +1,16 @@
+{
+  "name": "@repo/game",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "mkdir -p dist && cp -r src/* dist/",
+    "dev": "npx serve src -l 3000",
+    "lint": "echo 'No linting configured'",
+    "serve": "npx serve dist -l 3000"
+  },
+  "dependencies": {
+    "@repo/game-logic": "*"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}

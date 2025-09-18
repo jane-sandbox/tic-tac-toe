@@ -1,0 +1,24 @@
+{
+  "name": "tic-tac-toe-monorepo",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "docker:dev": "docker-compose up tic-tac-toe-dev --build",
+    "docker:prod": "docker-compose up tic-tac-toe-prod --build",
+    "docker:build:dev": "docker build --target development -t tic-tac-toe-dev .",
+    "docker:build:prod": "docker build --target production -t tic-tac-toe-prod .",
+    "depot:build:prod": "depot build --target production -t tic-tac-toe-prod .",
+    "docker:run:dev": "docker run -p 3000:3000 -v $(pwd):/app tic-tac-toe-dev",
+    "docker:run:prod": "docker run -p 3000:3000 tic-tac-toe-prod"
+  },
+  "devDependencies": {
+    "turbo": "^1.10.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "packageManager": "npm@9.0.0"
+}
